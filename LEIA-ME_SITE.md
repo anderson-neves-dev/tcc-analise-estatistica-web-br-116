@@ -27,10 +27,6 @@ docker-compose up -d api web
 
 Abra **http://localhost:8080**.
 
-## Editar seus dados pessoais
-
-Tudo fica em `web/src/dados/informacoesDoProjeto.ts` (nome, orientador, campus, e-mail, LinkedIn).
-Depois de editar: `docker-compose build web && docker-compose up -d web`.
 
 ## Desenvolver com recarga automática (opcional, precisa de Node 20 ou mais novo)
 
