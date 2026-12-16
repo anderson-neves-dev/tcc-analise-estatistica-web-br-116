@@ -11,6 +11,7 @@ export const INFORMACOES_DO_PROJETO = {
   ano: 2026,
   email: "andersonneves.dev@gmail.com",
   linkedin: "https://www.linkedin.com/in/anderson-neves-206316249/",
-  repositorio: "https://github.com/anderson-neves-dev",
+  repositorio:
+    "https://github.com/anderson-neves-dev/tcc-analise-estatistica-web-br-116/",
   referenciaDoAutor: "SANTOS, Anderson",
 };
