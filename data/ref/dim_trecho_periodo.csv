@@ -1,0 +1,19 @@
+id_trecho;km_ini;km_fim;grupo;valido_de;valido_ate;data_aproximada;fonte;observacao
+T01;0.0;388.0;simples;2007-01-01;2099-12-31;nao;SNV 2018-2025 + PRF;Obras de duplicacao a partir de 2022 perto do km 380 (SNV ainda PAV)
+T02a;388.0;403.8;simples;2007-01-01;2021-03-11;nao;DNIT 12/03/2021 + PRF;Antes da entrega do lote 6 (16 km)
+T02b;388.0;403.8;duplicada;2021-03-12;2099-12-31;nao;DNIT 12/03/2021 + PRF + SNV 2025;SNV so registrou em 2025
+T03a;403.8;413.0;simples;2007-01-01;2020-10-11;nao;DNIT 12/10/2020 + PRF;Antes da entrega do 1o segmento (9,2 km)
+T03b;403.8;413.0;duplicada;2020-10-12;2099-12-31;nao;DNIT 12/10/2020 + PRF + SNV 2022;SNV so registrou em 2022
+T04;413.0;430.0;urbano;2007-01-01;2099-12-31;nao;PRF + SNV;Perimetro urbano de Feira de Santana: fora da comparacao principal
+T05a;430.0;450.0;simples;2007-01-01;2015-12-31;sim;ViaBahia (obras desde 10/2015) + PRF;Data de entrega exata nao encontrada
+T05b;430.0;450.0;duplicada;2016-01-01;2099-12-31;sim;ViaBahia + PRF + SNV 2022;Duplicada em todo o periodo 2018-2025
+T06a;450.0;460.0;simples;2007-01-01;2016-12-31;sim;ViaBahia + PRF;Data de entrega exata nao encontrada
+T06b;450.0;460.0;duplicada;2017-01-01;2099-12-31;sim;ViaBahia + PRF + SNV 2022;Duplicada em todo o periodo 2018-2025
+T07a;460.0;465.0;simples;2007-01-01;2019-12-31;sim;ViaBahia dez/2019 + PRF;Ultimo trecho Antonio Cardoso-Santo Estevao liberado em dez/2019
+T07b;460.0;465.0;duplicada;2020-01-01;2099-12-31;sim;ViaBahia dez/2019 + PRF + SNV 2022;
+T08a;465.0;494.0;simples;2007-01-01;2015-12-31;sim;PRF + noticias ViaBahia;Data de entrega exata nao encontrada
+T08b;465.0;494.0;duplicada;2016-01-01;2099-12-31;sim;PRF + verificacao visual Google Maps (15/11/2026) + noticias;SNV marca PAV em todas as versoes. Fim da duplicacao no km 494 (coordenada -12.578774 -39.510451, km pela mediana de 27 acidentes PRF a ate 1 km)
+T09;494.0;500.0;simples;2007-01-01;2099-12-31;nao;Verificacao visual Google Maps + noticias ponte do Paraguacu (12/01/2018, km 495,5);Gargalo da ponte do Paraguacu e trecho ao sul: pista simples
+T10;500.0;820.0;simples;2007-01-01;2099-12-31;nao;SNV 2018-2025 + PRF;
+T11;820.0;830.0;urbano;2007-01-01;2099-12-31;nao;PRF + SNV;Travessia urbana de Vitoria da Conquista: fora da comparacao principal
+T12;830.0;946.0;simples;2007-01-01;2099-12-31;nao;SNV 2018-2025 + PRF;

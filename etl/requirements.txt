@@ -1,0 +1,15 @@
+pandas==2.2.*
+pyarrow
+geopandas
+pyogrio
+shapely
+sqlalchemy==2.*
+psycopg2-binary
+geoalchemy2
+openpyxl
+gdown
+requests
+scipy
+matplotlib
+jupyterlab
+pytest

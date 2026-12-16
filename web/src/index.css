@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@fontsource-variable/overpass";
+@import "leaflet/dist/leaflet.css";
+
+/*
+  Identidade visual: a sinalização das rodovias federais.
+  Asfalto no cabeçalho, verde das placas como cor da marca, o amarelo da faixa central
+  (justamente a linha que a duplicação substitui por um canteiro) como único acento.
+  A fonte Overpass foi desenhada a partir da Highway Gothic, a letra das placas de estrada.
+*/
+@theme {
+  --font-sans: "Overpass Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-asfalto: #1e2326;
+  --color-asfalto-claro: #2d3337;
+  --color-placa: #0b6b45;
+  --color-placa-escura: #08543a;
+  --color-placa-clara: #e3f1ea;
+  --color-faixa: #f2b705;
+  --color-papel: #f3f4f1;
+  --color-superficie: #fcfcfb;
+  --color-tinta: #15191b;
+  --color-tinta-secundaria: #4d5551;
+  --color-tinta-suave: #737a76;
+  --color-linha: #dcdfda;
+
+  /* Cores dos grupos de pista: as mesmas em gráficos, mapa e legendas */
+  --color-duplicada: #2a78d6;
+  --color-simples: #eb6834;
+  --color-urbano: #1baf7a;
+}
+
+@layer base {
+  html {
+    background: var(--color-papel);
+    color: var(--color-tinta);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100vh;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-faixa);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-faixa);
+    color: var(--color-tinta);
+  }
+  dialog::backdrop {
+    background: rgb(21 25 27 / 0.6);
+  }
+  .numeros-tabulares {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Ajustes do Leaflet para combinar com o site */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #e9ebe7;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 6px;
+}
+
+/* Fundo do mapa em tons de cinza: só as imagens do mapa base, não o calor nem os pontos */
+.leaflet-tile-pane {
+  filter: grayscale(1) brightness(1.04) contrast(0.92);
+}
