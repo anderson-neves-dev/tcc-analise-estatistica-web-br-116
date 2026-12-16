@@ -450,8 +450,7 @@ Todos os dados são públicos e não identificam as pessoas envolvidas nos acide
 
 **Anderson Neves dos Santos**
 Bacharelado em Sistemas de Informação, Instituto Federal da Bahia (IFBA), campus Vitória da Conquista.
-Orientador: _[nome do orientador]_
-
+Orientador: Andrique Figuereido
 Se usar este trabalho, cite:
 
 > Santos, A. N. (2026) "Engenharia e análise de dados aplicada à segurança viária: desenvolvimento de um pipeline de dados para análise comparativa de acidentes entre trechos duplicados e de pista simples da BR-116 no estado da Bahia (2018–2025)", Trabalho de Conclusão de Curso (Bacharelado em Sistemas de Informação), IFBA, Vitória da Conquista.
